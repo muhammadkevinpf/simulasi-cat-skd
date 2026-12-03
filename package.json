@@ -1,0 +1,32 @@
+{
+  "name": "simulasi-cat-skd-cpns-2026",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "db:setup": "tsx db/setup.ts",
+    "db:seed": "tsx db/seed.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "next": "latest",
+    "pg": "^8.16.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/pg": "^8.15.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "latest",
+    "tailwindcss": "^4",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  }
+}
