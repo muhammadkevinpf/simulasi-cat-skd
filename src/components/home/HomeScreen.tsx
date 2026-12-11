@@ -112,8 +112,8 @@ export function HomeScreen({
         <section className="bg-gradient-to-br from-navy-800 via-navy-900 to-slate-900 rounded-2xl p-6 sm:p-8 text-white shadow-lg relative overflow-hidden">
           <div className="relative z-10 max-w-3xl">
             <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/20 text-amber-300 border border-amber-400/30 mb-3">
-              Pembaruan 2026: {bankSummary.banks.length || 3} Bank Soal (
-              {bankSummary.totalQuestions || 330} Soal HOTS) • Soal &amp; Opsi
+              Pembaruan 2026: {bankSummary.banks.length || 4} Bank Soal (
+              {bankSummary.totalQuestions || 440} Soal HOTS) • Soal &amp; Opsi
               Otomatis Acak
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3">

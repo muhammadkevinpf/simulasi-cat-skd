@@ -4,14 +4,18 @@ import { Pool } from "pg";
 import { TWK_QUESTIONS } from "./seed-data/twk-questions";
 import { TWK_QUESTIONS_BATCH_2 } from "./seed-data/twk-questions-batch2";
 import { TWK_QUESTIONS_BATCH_3 } from "./seed-data/twk-questions-batch3";
+import { TWK_QUESTIONS_BATCH_4 } from "./seed-data/twk-questions-batch4";
 import { TIU_QUESTIONS } from "./seed-data/tiu-questions";
 import { TIU_QUESTIONS_BATCH_2 } from "./seed-data/tiu-questions-batch2";
 import { TIU_QUESTIONS_BATCH_3 } from "./seed-data/tiu-questions-batch3";
+import { TIU_QUESTIONS_BATCH_4 } from "./seed-data/tiu-questions-batch4";
 import { TKP_QUESTIONS } from "./seed-data/tkp-questions";
 import { TKP_QUESTIONS_BATCH_2_PART_1 } from "./seed-data/tkp-questions-batch2-part1";
 import { TKP_QUESTIONS_BATCH_2_PART_2 } from "./seed-data/tkp-questions-batch2-part2";
 import { TKP_QUESTIONS_BATCH_3_PART_1 } from "./seed-data/tkp-questions-batch3-part1";
 import { TKP_QUESTIONS_BATCH_3_PART_2 } from "./seed-data/tkp-questions-batch3-part2";
+import { TKP_QUESTIONS_BATCH_4_PART_1 } from "./seed-data/tkp-questions-batch4-part1";
+import { TKP_QUESTIONS_BATCH_4_PART_2 } from "./seed-data/tkp-questions-batch4-part2";
 import type { SeedQuestion } from "./seed-data/types";
 
 loadEnv({ path: path.resolve(process.cwd(), ".env.local") });
@@ -71,6 +75,14 @@ const BANK_SEEDS = [
       "Paket tingkat sulit (HOTS lanjutan): konflik norma konstitusi, silogisme majemuk, aljabar & peluang komplemen, matriks pusat/rotasi bertingkat, serta dilema etis ASN berlapis.",
     difficulty: "SULIT",
     displayOrder: 3,
+  },
+  {
+    code: "BANK_4",
+    name: "Simulasi Bank Soal 4",
+    description:
+      "Paket HOTS + lanjutan (C5–C6): sengketa kewenangan konstitusional & geopolitik digital, silogisme biimplikasi/De Morgan, deret 3-larik & analitis 2D, matriks 3×3 non-sudut, serta krisis tata kelola AI & integritas ASN tingkat tinggi.",
+    difficulty: "SULIT",
+    displayOrder: 4,
   },
 ] as const;
 
@@ -183,6 +195,10 @@ export async function runSeed(existingPool?: Pool) {
     ...attachBank(TIU_QUESTIONS_BATCH_3, "BANK_3"),
     ...attachBank(TKP_QUESTIONS_BATCH_3_PART_1, "BANK_3"),
     ...attachBank(TKP_QUESTIONS_BATCH_3_PART_2, "BANK_3"),
+    ...attachBank(TWK_QUESTIONS_BATCH_4, "BANK_4"),
+    ...attachBank(TIU_QUESTIONS_BATCH_4, "BANK_4"),
+    ...attachBank(TKP_QUESTIONS_BATCH_4_PART_1, "BANK_4"),
+    ...attachBank(TKP_QUESTIONS_BATCH_4_PART_2, "BANK_4"),
   ];
   validateSeedQuestions(allQuestions);
 
